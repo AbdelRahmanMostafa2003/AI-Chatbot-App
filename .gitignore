@@ -1,0 +1,17 @@
+# Backend
+backend/.env
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Logs and editor files
+*.log
+.DS_Store
+.vscode/
+.idea/
